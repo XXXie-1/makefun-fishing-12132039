@@ -4,3 +4,4 @@ out*/
 .harness-check/
 .makefun/credentials
 .makefun/*.tar.gz
+.makefun/*.log
