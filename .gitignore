@@ -1,0 +1,6 @@
+out*/
+.preview/
+.kit-latest/
+.harness-check/
+.makefun/credentials
+.makefun/*.tar.gz

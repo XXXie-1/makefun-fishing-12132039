@@ -1,0 +1,8 @@
+<svg viewBox="0 0 64 64">
+  <rect width="64" height="64" rx="12" fill="#102b2d"/>
+  <circle cx="43" cy="19" r="8" fill="#e0b96d"/>
+  <path d="M4 41c9-7 18-7 27 0s19 7 29 0v19H4z" fill="#2f6565"/>
+  <path d="M0 47c10-6 19-6 28 0s20 6 36 0" fill="none" stroke="#d8c18a" stroke-width="2"/>
+  <path d="M17 39c6-7 17-8 24-2l5-5v14l-5-4c-7 6-18 5-24-3z" fill="#efe1bd"/>
+  <circle cx="35" cy="36" r="1.7" fill="#1b302b"/>
+</svg>
